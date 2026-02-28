@@ -19,28 +19,13 @@
         "fontSettings",
         "storage"
     ],
+    "optional_host_permissions": [
+        "*://*/*"
+    ],
     "optional_permissions": [
         "bookmarks",
         "history",
         "management"
-    ],
-    "optional_host_permissions": [
-        "https://www.amazon.co.uk/",
-        "https://www.amazon.com/",
-        "http://cart.payments.ebay.co.uk/",
-        "https://www.facebook.com/", "https://m.facebook.com/",
-        "https://github.com/",
-        "https://accounts.google.com/", "https://mail.google.com/",
-        "https://www.linkedin.com/",
-        "https://login.live.com/", "https://*.mail.live.com/",
-        "https://www.reddit.com/",
-        "https://steamcommunity.com/",
-        "https://store.steampowered.com/",
-        "https://ticktick.com/",
-        "https://trello.com/",
-        "https://twitter.com/",
-        "http://api.openweathermap.org/",
-        "http://www.whatismyproxy.com/"
     ],
     "icons": {
         "16": "res/img/icon-16.png",

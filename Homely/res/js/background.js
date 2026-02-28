@@ -1,3 +1,20 @@
+// Proxy image fetches through the background script to bypass cross-origin canvas tainting
+chrome.runtime.onMessage.addListener(function(msg, sender, sendResponse) {
+    if (msg.type === "fetchImage" && msg.url) {
+        fetch(msg.url).then(function(resp) {
+            return resp.blob();
+        }).then(function(blob) {
+            var reader = new FileReader();
+            reader.onloadend = function() {
+                sendResponse({dataUrl: reader.result});
+            };
+            reader.readAsDataURL(blob);
+        }).catch(function() {
+            sendResponse({dataUrl: null});
+        });
+        return true;
+    }
+});
 var links;
 chrome.omnibox.onInputStarted.addListener(function() {
     chrome.storage.local.get("links", function(store) {

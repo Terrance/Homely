@@ -68,6 +68,31 @@ body.topbar-fix {
     border-color: #222;
     color: #fff;
 }
+.btn-accent {
+    background-color: #ddd;
+    border-color: #d4d4d4;
+    color: #333;
+}
+.btn-accent:hover,
+.btn-accent:focus,
+.btn-accent:active,
+.btn-accent.active {
+    background-color: #cfcfcf;
+    border-color: #c3c3c3;
+}
+.panel-dark .btn-accent {
+    background-color: #444;
+    border-color: #404040;
+    color: #fff;
+}
+.panel-dark .btn-accent:hover,
+.panel-dark .btn-accent:focus,
+.panel-dark .btn-accent:active,
+.panel-dark .btn-accent.active {
+    background-color: #333;
+    border-color: #222;
+    color: #fff;
+}
 .panel.panel-dark {
     background-color: #222;
     border-color: #080808;
@@ -98,6 +123,17 @@ a {
 }
 #links .panel-body .btn {
     white-space: normal;
+}
+#links .btn-label {
+    position: relative;
+}
+#links .btn-icon {
+    height: 24px;
+    width: 24px;
+    position: absolute;
+    right: calc(100% + 6px);
+    top: 50%;
+    transform: translateY(-50%);
 }
 #links-editor .alert {
     margin-bottom: 0;
